@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+*.tmp
+backend/smartserve.db
+artifacts/print-*.html
